@@ -5,22 +5,17 @@ import { Inter } from 'next/font/google';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'EB Development - Code & Web Development',
-  description: 'Portfólio profissional de desenvolvimento web. Especializado em React, Next.js e soluções full stack modernas.',
+  title: 'EB Tecnologia & Soluções | Tecnologia para sua empresa',
+  description:
+    'Soluções completas de T.I. para empresas: segurança da informação, nuvem, suporte especializado, redes, infraestrutura e consultoria.',
   openGraph: {
-    images: [
-      {
-        url: 'https://bolt.new/static/og_default.png',
-      },
-    ],
+    title: 'EB Tecnologia & Soluções',
+    description:
+      'Sua empresa sempre conectada, mais produtiva. Tecnologia e soluções completas para o seu negócio.',
+    type: 'website',
   },
   twitter: {
-    card: 'summary_large_image',
-    images: [
-      {
-        url: 'https://bolt.new/static/og_default.png',
-      },
-    ],
+    card: 'summary',
   },
 };
 
@@ -30,7 +25,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="pt-BR">
       <body className={inter.className}>{children}</body>
     </html>
   );

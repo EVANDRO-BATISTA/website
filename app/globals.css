@@ -16,6 +16,55 @@
   }
 }
 
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  background: #050b16;
+}
+
+::selection {
+  color: #050b16;
+  background: #7dd3fc;
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(rgba(56, 189, 248, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 189, 248, 0.035) 1px, transparent 1px);
+  background-position: center top;
+  background-size: 64px 64px;
+  mask-image: linear-gradient(to bottom, black 0%, black 70%, transparent 100%);
+}
+
+.nav-link {
+  color: #cbd5e1;
+  font-size: 0.875rem;
+  transition: color 180ms ease;
+}
+
+.nav-link:hover {
+  color: #7dd3fc;
+}
+
+.section-eyebrow {
+  color: #7dd3fc;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.section-title {
+  color: white;
+  font-size: clamp(1.9rem, 4vw, 3rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+}
+
 @layer base {
   :root {
     --background: 0 0% 100%;
