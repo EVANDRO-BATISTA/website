@@ -42,7 +42,7 @@ const services = [
     icon: ServerCog,
     title: 'Suporte especializado',
     description:
-      'Apoio técnico e desenvolvimento para resolver desafios do dia a dia e manter tudo funcionando.',
+      'Apoio técnico para resolver desafios do dia a dia e manter tudo funcionando.',
     number: '03',
   },
   {
@@ -63,38 +63,35 @@ const services = [
 
 const projects = [
   {
-    title: 'Site_B2B',
+    title: 'Modernização da infraestrutura',
     description:
-      'Site institucional moderno para empresas de tecnologia que vendem para outras empresas.',
-    tech: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
-    link: 'https://v0-site-b2-b-tech.vercel.app/',
-    category: 'Institucional',
+      'Estruturação de redes, equipamentos e ambientes de trabalho para aumentar estabilidade e facilitar a expansão da empresa.',
+    tech: ['Redes', 'Servidores', 'Monitoramento'],
+    category: 'Infraestrutura',
     number: '01',
   },
   {
-    title: 'Landing Page Cursos',
+    title: 'Proteção e continuidade',
     description:
-      'Página de alta conversão para apresentar cursos online e captar leads para webinars.',
-    tech: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
-    link: 'https://v0-landing-page-para-cursos-beta.vercel.app/',
-    category: 'Marketing digital',
+      'Adoção de práticas de segurança, backups e controles para reduzir riscos e manter os dados da operação acessíveis.',
+    tech: ['Backup', 'Segurança', 'Recuperação'],
+    category: 'Segurança da informação',
     number: '02',
   },
   {
-    title: 'Registro Público de Pets',
+    title: 'Suporte técnico contínuo',
     description:
-      'Sistema para tutores cadastrarem, atualizarem e compartilharem informações dos seus pets.',
-    tech: ['Next.js', 'React', 'Supabase', 'SWR'],
-    link: 'https://registro-publico-de-pets.vercel.app/',
-    category: 'Aplicação web',
+      'Atendimento técnico próximo para identificar problemas, manter equipamentos em funcionamento e orientar a equipe.',
+    tech: ['Help desk', 'Diagnóstico', 'Manutenção'],
+    category: 'Suporte especializado',
     number: '03',
   },
 ];
 
 const skills = [
-  { title: 'Frontend', items: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS'] },
-  { title: 'Backend', items: ['Node.js', 'Python', 'APIs REST', 'PostgreSQL'] },
-  { title: 'Plataforma', items: ['Git', 'Docker', 'CI/CD', 'Supabase'] },
+  { title: 'Infraestrutura', items: ['Redes', 'Servidores', 'Nuvem', 'Backup'] },
+  { title: 'Segurança', items: ['Antivírus', 'Firewall', 'LGPD', 'Controles'] },
+  { title: 'Atendimento', items: ['Suporte', 'Diagnóstico', 'Consultoria', 'Monitoramento'] },
 ];
 
 export default function Home() {
@@ -206,7 +203,7 @@ export default function Home() {
                   Mais tempo para o que faz seu negócio crescer.
                 </p>
                 <p className="mt-3 text-sm leading-6 text-slate-400">
-                  Da infraestrutura ao desenvolvimento, conte com apoio especializado em cada etapa.
+                  Da infraestrutura ao suporte, conte com um parceiro próximo em cada etapa.
                 </p>
               </div>
               <div className="grid grid-cols-2 gap-3">
@@ -223,7 +220,7 @@ export default function Home() {
                 Vamos cuidar da sua tecnologia <ArrowRight size={18} />
               </a>
             </div>
-            <div className="absolute -bottom-5 -left-5 hidden rounded-2xl border border-sky-300/20 bg-[#0b1c2f] px-5 py-4 shadow-xl sm:block">
+            <div className="absolute -bottom-14 -left-5 z-10 hidden rounded-2xl border border-sky-300/20 bg-[#0b1c2f] px-5 py-4 shadow-xl sm:block">
               <p className="text-xs uppercase tracking-wider text-slate-400">Foco no seu negócio</p>
               <p className="mt-1 font-semibold text-white">A tecnologia é com a EB<span className="text-amber-300">.</span></p>
             </div>
@@ -270,12 +267,13 @@ export default function Home() {
             <h2 className="section-title mt-3">Experiência técnica. <span className="text-amber-300">Visão de negócio.</span></h2>
             <p className="mt-6 leading-7 text-slate-400">
               Sou Evandro da Silva Batista, profissional de tecnologia com mais de 7 anos de
-              experiência, Bacharel em Engenharia de Computação e pós-graduado em Desenvolvimento Full Stack.
+              experiência e Bacharel em Engenharia de Computação, com atuação voltada a soluções
+              práticas de infraestrutura e T.I. para empresas.
             </p>
             <p className="mt-4 leading-7 text-slate-400">
-              Na EB, uno desenvolvimento moderno, backend e infraestrutura para transformar
-              desafios em soluções escaláveis, intuitivas e seguras — sempre com foco em
-              resultados reais para cada negócio.
+              Na EB, conecto suporte técnico, segurança, redes e consultoria para resolver
+              desafios reais, manter a operação funcionando e ajudar o negócio a crescer
+              com mais confiança.
             </p>
             <a href="#contato" className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-sky-300 transition hover:text-sky-200">
               Vamos conversar sobre sua empresa <ArrowDownRight size={17} />
@@ -314,10 +312,10 @@ export default function Home() {
           <div className="mb-12 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
               <p className="section-eyebrow">Trabalho em destaque</p>
-              <h2 className="section-title mt-3">Projetos que viram <span className="text-sky-300">soluções.</span></h2>
+              <h2 className="section-title mt-3">Tecnologia que vira <span className="text-sky-300">solução.</span></h2>
             </div>
             <p className="max-w-md leading-7 text-slate-400">
-              Uma seleção de experiências digitais desenvolvidas para resolver desafios reais.
+              Exemplos de soluções em T.I. voltadas à segurança, estabilidade e produtividade da sua empresa.
             </p>
           </div>
           <div className="grid gap-5 lg:grid-cols-3">
@@ -338,14 +336,9 @@ export default function Home() {
                     </span>
                   ))}
                 </div>
-                <a
-                  href={project.link}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="mt-7 inline-flex items-center justify-between border-t border-white/[0.08] pt-4 text-sm font-semibold text-slate-200 transition group-hover:text-amber-300"
-                >
-                  Explorar projeto <ArrowUpRight size={17} />
-                </a>
+                <div className="mt-7 flex items-center border-t border-white/[0.08] pt-4 text-sm font-semibold text-slate-200">
+                  Solução sob medida
+                </div>
               </article>
             ))}
           </div>
