@@ -22,6 +22,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 const whatsappUrl =
   'https://wa.me/5569983319084?text=Ol%C3%A1%2C%20gostaria%20de%20conhecer%20as%20solu%C3%A7%C3%B5es%20da%20EB.';
+const logoSrc = `${process.env.NEXT_PUBLIC_BASE_PATH || ''}/LogoEB.png`;
 
 const services = [
   {
@@ -104,7 +105,7 @@ export default function Home() {
         >
           <a href="#inicio" className="flex items-center gap-3" aria-label="EB, início">
             <Image
-              src="/LogoEB.png"
+              src={logoSrc}
               alt=""
               width={44}
               height={44}
@@ -185,7 +186,7 @@ export default function Home() {
             <div className="relative overflow-hidden rounded-[1.7rem] border border-white/10 bg-[#091525]/95 p-6 shadow-2xl shadow-black/40 sm:p-8">
               <div className="flex items-center justify-between border-b border-white/[0.08] pb-5">
                 <div className="flex items-center gap-3">
-                  <Image src="/LogoEB.png" alt="Símbolo EB" width={48} height={48} className="rounded-full" />
+                  <Image src={logoSrc} alt="Símbolo EB" width={48} height={48} className="rounded-full" />
                   <div>
                     <p className="font-semibold text-white">EB Tecnologia &amp; Soluções</p>
                     <p className="mt-1 text-xs text-slate-400">Tecnologia a serviço do seu negócio</p>
@@ -380,7 +381,7 @@ export default function Home() {
       <footer className="border-t border-white/[0.07] px-5 py-7 sm:px-8">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-5 sm:flex-row">
           <a href="#inicio" className="flex items-center gap-2.5">
-            <Image src="/LogoEB.png" alt="" width={32} height={32} className="rounded-full" />
+            <Image src={logoSrc} alt="" width={32} height={32} className="rounded-full" />
             <span className="text-sm font-semibold text-slate-300">EB Tecnologia &amp; Soluções</span>
           </a>
           <p className="text-center text-xs text-slate-500">© 2026 EB Tecnologia &amp; Soluções. Todos os direitos reservados.</p>
