@@ -21,7 +21,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 const whatsappUrl =
-  'https://wa.me/5569983319084?text=Ol%C3%A1%2C%20gostaria%20de%20conhecer%20as%20solu%C3%A7%C3%B5es%20da%20EB.';
+  'https://wa.me/5569993319084?text=Ol%C3%A1%2C%20gostaria%20de%20conhecer%20as%20solu%C3%A7%C3%B5es%20da%20EB.';
 const logoSrc = `${process.env.NEXT_PUBLIC_BASE_PATH || ''}/LogoEB.png`;
 
 const services = [
