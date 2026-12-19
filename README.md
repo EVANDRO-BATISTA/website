@@ -46,3 +46,4 @@ npm run start
 - Metadados do site: `app/layout.tsx`
 - Estilos globais: `app/globals.css`
 - Logotipo: `public/LogoEB.png`
+- Fotos dos serviços: `public/services/` ([Licença Unsplash](https://unsplash.com/license), gratuita inclusive para fins comerciais)

@@ -30,6 +30,8 @@ const services = [
     title: 'Segurança da informação',
     description:
       'Mais proteção para seus dados, sistemas e operação, com soluções pensadas para a realidade do seu negócio.',
+    image: '/services/security.jpg',
+    imageAlt: 'Detalhe de circuitos eletrônicos em uma placa de computador',
     number: '01',
   },
   {
@@ -37,6 +39,8 @@ const services = [
     title: 'Soluções em nuvem',
     description:
       'Ambientes conectados, acessíveis e preparados para acompanhar o crescimento da sua empresa.',
+    image: '/services/cloud.jpg',
+    imageAlt: 'Vista da Terra à noite, representando conectividade global',
     number: '02',
   },
   {
@@ -44,6 +48,8 @@ const services = [
     title: 'Suporte especializado',
     description:
       'Apoio técnico para resolver desafios do dia a dia e manter tudo funcionando.',
+    image: '/services/support.jpg',
+    imageAlt: 'Técnico realizando manutenção em uma placa de computador',
     number: '03',
   },
   {
@@ -51,6 +57,8 @@ const services = [
     title: 'Redes e infraestrutura',
     description:
       'Infraestrutura confiável para conectar pessoas, ferramentas e processos com mais eficiência.',
+    image: '/services/network.jpg',
+    imageAlt: 'Equipamentos e servidores em um data center',
     number: '04',
   },
   {
@@ -58,6 +66,8 @@ const services = [
     title: 'Consultoria em T.I.',
     description:
       'Orientação próxima para escolher tecnologias e transformar necessidades em soluções práticas.',
+    image: '/services/consulting.jpg',
+    imageAlt: 'Equipe reunida em uma conversa de planejamento',
     number: '05',
   },
 ];
@@ -245,7 +255,7 @@ export default function Home() {
             </p>
           </div>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
-            {services.map(({ icon: Icon, title, description, number }) => (
+            {services.map(({ icon: Icon, title, description, image, imageAlt, number }) => (
               <article key={title} className="service-card group rounded-2xl border border-white/[0.08] bg-[#0b1727] p-5 transition duration-300 hover:-translate-y-1 hover:border-sky-400/35 hover:bg-[#0d1d30]">
                 <div className="flex items-center justify-between">
                   <span className="flex h-11 w-11 items-center justify-center rounded-xl border border-sky-300/15 bg-sky-400/[0.08] text-sky-300 transition group-hover:border-sky-300/30 group-hover:bg-sky-400/15">
@@ -253,6 +263,14 @@ export default function Home() {
                   </span>
                   <span className="text-xs tracking-widest text-slate-600">{number}</span>
                 </div>
+                <Image
+                  src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}${image}`}
+                  alt={imageAlt}
+                  width={960}
+                  height={600}
+                  sizes="(min-width: 1024px) 20vw, (min-width: 640px) 50vw, 100vw"
+                  className="mt-5 h-32 w-full rounded-xl object-cover"
+                />
                 <h3 className="mt-6 text-lg font-semibold leading-6 text-white">{title}</h3>
                 <p className="mt-3 text-sm leading-6 text-slate-400">{description}</p>
               </article>
